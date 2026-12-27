@@ -1,7 +1,6 @@
 .env
 .env.*
 !.env.example
-<<<<<<< HEAD
 .idea/
 .vscode/
 target/
@@ -9,9 +8,3 @@ uploads/
 ai-service/
 run-dev.bat
 README.md
-=======
-node_modules/
-dist/
-.vite/
-*.log
->>>>>>> f6d8b8ae5a6ca335037c1b640cfd1caa3d518f3d
